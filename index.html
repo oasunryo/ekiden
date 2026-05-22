@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>하코네원정대 | 처음 가는 하코네 에키덴, 함께 가는 안심 직관 원정</title>
+  <meta name="description" content="100년 역사의 일본 신년 최대 스포츠 축제 '하코네 에키덴'을 처음 가는 팬들을 위한 밀착 동행 투어. 에키덴 박물관 도슨트, 코스 체험 러닝, 시크릿 응원 포인트까지 오직 관전에만 몰입하세요.">
+  <meta name="keywords" content="하코네원정대, 하코네 에키덴, 하코네 역전, 마라톤 직관, 하코네 에키덴 박물관, 스포츠 여행, 러닝 동호회, 일본 마라톤">
+  <meta property="og:title" content="하코네원정대 | 처음 가는 하코네, 함께 가는 원정">
+  <meta property="og:description" content="혼자 가기 막막했던 하코네 에키덴 직관, 소그룹 전문 크루와 함께 실패 없이 선명하게 경험하세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/hero.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 fill=%22%23EF4444%22/></svg>">
+  
+  <!-- Custom Styles Sheet -->
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+     1. HEADER (Navigation)
+     ========================================================================== -->
+  <header class="site-header" id="main-header">
+    <div class="container flex-between">
+      <a href="#" class="logo">
+        <span class="logo-symbol"></span>
+        하코네원정대
+      </a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">소개</a></li>
+          <li><a href="#timeline" class="nav-link">상세 일정</a></li>
+          <li><a href="#crew" class="nav-link">크루 소개</a></li>
+          <li><a href="#price" class="nav-link">투어 신청</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <button class="btn btn-primary open-modal-btn">원정 신청하기</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+     2. HERO SECTION
+     ========================================================================== -->
+  <section class="hero" id="home">
+    <div class="container grid-2">
+      <!-- Left Hero Content -->
+      <div class="hero-content">
+        <span class="hero-tag">하코네 에키덴 초행 팬을 위한 원정</span>
+        <h1 class="hero-title">처음 가는 하코네,<br>함께 가는 원정</h1>
+        <p class="hero-desc">
+          전날에는 코스를 직접 밟고, 박물관에서 100년 역사를 배우며,<br>대회 당일에는 가장 뜨거운 현장에서 함께 응원합니다.<br>혼자 준비하기 막막했던 하코네 원정을 더 쉽고 선명하게 경험하세요.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary open-modal-btn">원정 신청하기</button>
+          <a href="#timeline" class="btn btn-secondary">투어 일정 보기</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge-item">
+            <span class="badge-dot"></span>
+            <span>초행 팬 맞춤 동선 안내</span>
+          </div>
+          <div class="badge-item">
+            <span class="badge-dot"></span>
+            <span>코스 체험 + 박물관 + 현장 응원</span>
+          </div>
+          <div class="badge-item">
+            <span class="badge-dot"></span>
+            <span>소그룹 원정 운영</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right Hero Visual -->
+      <div class="hero-visual">
+        <div class="hero-img-wrapper">
+          <img src="./assets/hero.png" alt="차가운 새벽 분위기 속에 붉은 네온 타스키가 빛나는 하코네 도로">
+        </div>
+        <!-- Absolute Overlay Cards -->
+        <div class="schedule-cards-container">
+          <div class="overlay-card">
+            <span class="overlay-card-num">Day 1</span>
+            <span class="overlay-card-text">코스 러닝 & 에키덴 박물관 역사 투어</span>
+          </div>
+          <div class="overlay-card">
+            <span class="overlay-card-num">Day 2</span>
+            <span class="overlay-card-text">새벽 차가운 공기 속 명당 선점 & 실전 직관</span>
+          </div>
+          <div class="overlay-card">
+            <span class="overlay-card-num">Point</span>
+            <span class="overlay-card-text">소그룹 맞춤 이동 동선 및 에키덴 가이드 제공</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Red Glowing Divider Line -->
+  <div class="tasuki-divider"></div>
+
+  <!-- ==========================================================================
+     3. PROBLEM SECTION (Empathy)
+     ========================================================================== -->
+  <section class="reveal" id="about">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-tag">직관의 장벽</span>
+        <h2 class="section-title">하코네 에키덴,<br>망설여지던 현실적인 이유들</h2>
+        <p class="section-desc" style="margin: 0 auto;">매년 수백만 명의 관중이 운집하고 영하의 한파 속에서 벌어지는 정월 축제, 초행 팬 혼자 가기에는 넘어야 할 난관이 많습니다.</p>
+      </div>
+      
+      <div class="problem-cards">
+        <div class="glass-card problem-card">
+          <div class="problem-icon">🏔️</div>
+          <h3 class="problem-title">신년 교통망과 숙소 마감</h3>
+          <p class="problem-text">1월 2~3일 하코네 일대는 숙박 예약이 극도로 어려우며, 복잡한 등산전차와 버스 교통은 미리 짜인 현지 팁 없이는 동선이 엉키기 쉽습니다.</p>
+        </div>
+        
+        <div class="glass-card problem-card">
+          <div class="problem-icon">🚩</div>
+          <h3 class="problem-title">관전 명당 정보의 부재</h3>
+          <p class="problem-text">러너가 통과하는 시간은 단 몇 초. 어떤 길목에서 기다려야 시야가 가리지 않고 선수를 바로 눈앞에서 볼 수 있는지 알 수 없습니다.</p>
+        </div>
+        
+        <div class="glass-card problem-card">
+          <div class="problem-icon">📖</div>
+          <h3 class="problem-title">100년 역사의 깊이 부족</h3>
+          <p class="problem-text">단순히 스쳐 지나가는 선수를 구경하는 여행을 넘어, 각 대학의 청춘 드라마와 박물관 유물이 주는 진짜 전율을 느끼기 어렵습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tasuki-divider"></div>
+
+  <!-- ==========================================================================
+     4. SOLUTION SECTION (Core Values)
+     ========================================================================== -->
+  <section class="reveal">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-tag">원정대의 해법</span>
+        <h2 class="section-title">처음 가는 팬도 안심할 수 있는<br>현장 밀착 솔루션</h2>
+        <p class="section-desc" style="margin: 0 auto;">스포츠 덕후 크루와 안전 동행 전문가가 결합하여 가장 확실하고 감동적인 관전 여정을 선물합니다.</p>
+      </div>
+      
+      <div class="solution-grid">
+        <div class="glass-card solution-card">
+          <div class="solution-num">01</div>
+          <h3>최적의 전술적 동선 설계</h3>
+          <p>수년간 에키덴을 직관한 노하우를 바탕으로, 번잡한 동선을 우회하여 선수 통과 전 명당에 먼저 도달하는 정예 스케줄을 운영합니다.</p>
+        </div>
+        
+        <div class="glass-card solution-card">
+          <div class="solution-num">02</div>
+          <h3>깊이 있는 역사 도슨트</h3>
+          <p>하코네 에키덴 박물관에 입장하여 100년간 쌓여 온 대학 러너들의 땀방울, 승리의 기적, 그리고 역사적인 전시물에 대한 해설을 제공합니다.</p>
+        </div>
+        
+        <div class="glass-card solution-card">
+          <div class="solution-num">03</div>
+          <h3>안전한 10인 이하 소그룹</h3>
+          <p>관광지 패키지처럼 번잡하지 않게 10인 이하 소수 정예로만 팀을 이루어, 크루의 세밀한 동선 통제 하에 안전하고 몰입도 있게 이동합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tasuki-divider"></div>
+
+  <!-- ==========================================================================
+     5. INTERACTIVE TIMELINE SECTION (Day 1 / Day 2 Program)
+     ========================================================================== -->
+  <section class="timeline-section reveal" id="timeline">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <span class="section-tag">스케줄 요약</span>
+        <h2 class="section-title">하코네원정대 1박 2일 일정표</h2>
+        <p class="section-desc" style="margin: 0 auto;">전날의 역사 공부와 달리기 체험부터 본 대회 직관까지 알차게 구성된 몰입형 일정입니다.</p>
+      </div>
+      
+      <!-- Day 1 & Day 2 Switching Tabs -->
+      <div class="timeline-switcher">
+        <button class="switcher-btn active" data-tab="day1">Day 1: 역사와 코스 (1월 2일)</button>
+        <button class="switcher-btn" data-tab="day2">Day 2: 실전 응원의 열기 (1월 3일)</button>
+      </div>
+      
+      <!-- TAB CONTENT: Day 1 -->
+      <div class="timeline-tab-content active" id="day1">
+        <div class="grid-2" style="align-items: center;">
+          <!-- Left Timeline Nodes -->
+          <div class="timeline-wrapper">
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-time">13:00</div>
+                <h4>에키덴 박물관 단독 도슨트 투어</h4>
+                <p>1920년부터 오늘날까지 이어진 전설들의 역사적 사진, 실제 릴레이에 쓰인 타스키 끈, 명장면 아카이브 전시물들을 크루의 스토리 해설과 함께 감상하며 에키덴의 헤리티지를 배웁니다.</p>
+              </div>
+            </div>
+            
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-time">15:00</div>
+                <h4>하코네 5구 언덕 코스 가벼운 러닝 & 트레킹</h4>
+                <p>러너들이 심장을 터트리며 달리는 해발 800m 산악 구간인 '5구'의 하이라이트 도로를 직접 걸어보고 달립니다. 선수들의 발걸음을 몸소 실감하며 내일 벌어질 경기를 예측해봅니다.</p>
+              </div>
+            </div>
+            
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-time">18:00</div>
+                <h4>에키덴 전야분석 토크 & 온천 온 세션</h4>
+                <p>하코네의 따뜻한 온천에서 몸을 녹인 후, 전통 저녁 식사와 함께 이번 대회의 강력한 우승 후보 대학들과 에이스 러너들, 관전 포인트에 대한 전야 토크를 나눕니다.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Visual Graphic -->
+          <div class="timeline-visual">
+            <img src="./assets/museum.png" alt="하코네 에키덴 박물관 유물들이 따뜻한 스포트라이트와 딥 네이비 톤으로 진열되어 있는 전경">
+          </div>
+        </div>
+      </div>
+      
+      <!-- TAB CONTENT: Day 2 -->
+      <div class="timeline-tab-content" id="day2">
+        <div class="grid-2" style="align-items: center;">
+          <!-- Left Timeline Nodes -->
+          <div class="timeline-wrapper">
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-time">06:30</div>
+                <h4>차가운 새벽 공기 속 명당 스폿 선점</h4>
+                <p>하코네 산간 일대의 맑고 차가운 새벽 공기 속에 모입니다. 크루가 수년간 디버깅한 복잡하지 않으면서도 러너들을 가장 가까이에서 볼 수 있는 최적의 시크릿 관전 포인트를 확보합니다.</p>
+              </div>
+            </div>
+            
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-time">08:00</div>
+                <h4>선수 통과 & 현장 응원 및 촬영 세션</h4>
+                <p>저 멀리 다가오는 경찰 오토바이와 선두 헬기의 소리. 시속 20km가 넘는 속도로 눈앞을 질주하는 러너들의 거친 숨소리와 열기가 차가운 아침 김 속에 퍼져나가는 순간을 생생하게 응원하고 기록합니다.</p>
+              </div>
+            </div>
+            
+            <div class="timeline-item">
+              <div class="timeline-node"></div>
+              <div class="timeline-card">
+                <div class="timeline-time">11:00</div>
+                <h4>골인 골목 피날레 관전 & 로컬 네트워킹</h4>
+                <p>마지막 주자가 온 마음을 모아 골인하는 종착지 골목에서 뜨거운 기립박수를 보내고, 원정대에서 준비한 한정판 에키덴 굿즈 투어 및 따뜻한 하코네 로컬 푸드를 먹으며 원정을 마무리합니다.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Visual Graphic -->
+          <div class="timeline-visual">
+            <img src="./assets/cheer.png" alt="눈 덮인 하코네 고갯길을 달리는 대학 러너와 그를 뜨겁게 응원하는 새벽녘 관중들">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tasuki-divider"></div>
+
+  <!-- ==========================================================================
+     6. CREW SECTION (Trust)
+     ========================================================================== -->
+  <section class="reveal" id="crew">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-tag">동행 크루</span>
+        <h2 class="section-title">함께 달리고 안내할<br>하코네원정대 전문가 크루</h2>
+        <p class="section-desc" style="margin: 0 auto;">역사와 현장을 꿰뚫어 보는 에키덴 덕후 리더와 로컬 동선 안전 가이드가 최고의 안정감을 선사합니다.</p>
+      </div>
+      
+      <div class="crew-grid">
+        <!-- Crew 1 -->
+        <div class="glass-card crew-card">
+          <div class="crew-avatar">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+          </div>
+          <div class="crew-info">
+            <h3>강민우 리더 크루</h3>
+            <div class="crew-role">러닝 전문 코치 & 에키덴 저널리스트</div>
+            <p class="crew-bio">마라톤 러닝 경력 12년. 하코네 에키덴 대학 전력 분석과 100년 역사를 아우르는 전문적인 설명으로 직관의 깊이를 더해줄 스포츠 전문 가이드입니다.</p>
+          </div>
+        </div>
+        
+        <!-- Crew 2 -->
+        <div class="glass-card crew-card">
+          <div class="crew-avatar">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+          </div>
+          <div class="crew-info">
+            <h3>사토 켄지 코디네이터</h3>
+            <div class="crew-role">하코네 거주 로컬 가이드 & 안전 관리자</div>
+            <p class="crew-bio">하코네유모토에서 8년째 거주 중인 현지 안전 코디네이터. 대회 당일 엄청난 인파 속에서도 대기 시간을 대폭 줄일 수 있는 시크릿 지름길 교통망을 장악하고 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tasuki-divider"></div>
+
+  <!-- ==========================================================================
+     7. PRICING & INCLUSIONS SECTION
+     ========================================================================== -->
+  <section class="reveal" id="price">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-tag">원정 참가비</span>
+        <h2 class="section-title">오직 에키덴에만 몰입할 수 있도록<br>모든 준비를 장악했습니다</h2>
+        <p class="section-desc" style="margin: 0 auto;">복잡한 박물관 절차와 가이딩, 현장 장비까지 올인원으로 제공하는 명확하고 합리적인 가치입니다.</p>
+      </div>
+      
+      <div class="glass-card price-card">
+        <div class="price-header">
+          <h3 class="price-title">1박 2일 에키덴 올인원 관전 패키지</h3>
+          <div class="price-amount">₩ 350,000 <span>/ 1인</span></div>
+        </div>
+        
+        <table class="price-details-table">
+          <tr class="price-row">
+            <td class="price-cell-title">역사 & 지식</td>
+            <td class="price-cell-desc">하코네 에키덴 박물관 단독 입장권 및 크루 전문 1:1 도슨트 해설 + 전용 가이드북</td>
+          </tr>
+          <tr class="price-row">
+            <td class="price-cell-title">코스 체험</td>
+            <td class="price-cell-desc">전문 러닝 코치 동행 하코네 5구 언덕길 로드 트레킹 & 러닝 가이드 + 긴급 지원 차량</td>
+          </tr>
+          <tr class="price-row">
+            <td class="price-cell-title">응원 명당 케어</td>
+            <td class="price-cell-desc">크루들이 선정한 최적의 관전 핫스폿 확보 및 안내 + 응원 전용 툴킷 (담요, 핫팩, 따뜻한 차, 깃발)</td>
+          </tr>
+          <tr class="price-row">
+            <td class="price-cell-title">네트워킹</td>
+            <td class="price-cell-desc">첫날 저녁 에키덴 전야 프리뷰 토크 콘서트 + 하코네 전통 료칸 저녁 식사 및 따뜻한 온천 연계</td>
+          </tr>
+          <tr class="price-row">
+            <td class="price-cell-title">밀착 안전</td>
+            <td class="price-cell-desc">최대 10인 소규모 안전 대열 운영 + 신년 하코네 맞춤 교통 쾌속 동선 가이딩 + 여행자 보험</td>
+          </tr>
+        </table>
+        
+        <div class="price-footer">
+          <button class="btn btn-primary btn-large open-modal-btn" style="font-size: 1.15rem; padding: 1.2rem 3.5rem;">선착순 10명 원정대 신청하기</button>
+          <p>* 항공권 및 개별 하코네 이동 대중교통편, 숙박비는 미포함이며 인근 제휴 숙소 예약 연계가 가능합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tasuki-divider"></div>
+
+  <!-- ==========================================================================
+     8. FAQ SECTION
+     ========================================================================== -->
+  <section class="reveal" id="faq">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-tag">자주 묻는 질문</span>
+        <h2 class="section-title">하코네원정대에 대해 궁금한 점들</h2>
+        <p class="section-desc" style="margin: 0 auto;">처음 참가하시는 분들이 자주 묻고 걱정하시는 사항들을 투명하게 답변해 드립니다.</p>
+      </div>
+      
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Q. 평소에 조깅이나 러닝을 전혀 안 하는 초보자도 참여할 수 있나요?
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A. 네, 전적으로 가능합니다! Day 1 코스 체험 세션은 페이스에 맞춰 걷거나 가볍게 조깅하는 두 그룹으로 분리하여 안전 차량 통제 하에 진행됩니다. 스포츠 응원 열정과 가벼운 트레킹 체력만 있으면 누구든지 즐기실 수 있습니다.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Q. 1월 초의 하코네 산간 지역 날씨와 의류 준비는 어떻게 해야 하나요?
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A. 1월 초 하코네의 아침 기온은 영하에 수렴하며, 산 바람 때문에 한기가 강합니다. 바람막이, 가볍고 두꺼운 패딩 등 레이어링할 수 있는 의류를 적극 추천해 드립니다. 원정대 측에서도 고성능 핫팩과 현지 털장갑, 그리고 아침 관전 시 체온 유지를 돕기 위한 보온 담요를 지급해 드립니다.
+            </div>
+          </div>
+        </div>
+        
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Q. 숙박과 일본 현지 교통 예약은 어떻게 이루어지나요?
+            <svg class="faq-icon-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              A. 원정 참가비 내에 하코네 현지 내에서의 전야제 및 박물관 동선은 가이드가 포함되어 있으나 개별 숙소는 불포함입니다. 다만, 신청자분들에 한하여 하코네 산 정상부에 위치한 온천 숙소 또는 코스 근접 숙소를 최우선으로 확보하여 연계해 드리는 대행 예약을 지원해 드리고 있습니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     9. FOOTER
+     ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logo">
+        <a href="#" class="logo" style="justify-content: center;">
+          <span class="logo-symbol"></span>
+          하코네원정대
+        </a>
+      </div>
+      <p class="footer-text">100년을 이어온 청춘의 레이스, 이제 화면 속 관람객이 아닌 현장의 목격자가 되어보세요.</p>
+      <div class="footer-btn-wrapper">
+        <button class="btn btn-primary open-modal-btn" style="font-size: 1.1rem; padding: 1rem 3rem;">지금 원정대 참가 신청하기</button>
+      </div>
+      <p class="footer-copy">&copy; 2026 하코네원정대. All Rights Reserved. Designed by Antigravity.</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+     10. INTERACTIVE BOOKING MODAL (POPUP FORM)
+     ========================================================================== -->
+  <div class="modal" id="booking-modal">
+    <div class="modal-overlay" id="modal-overlay-bg"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="close-modal-btn">
+        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+      <h3 class="modal-title">하코네원정대 합류 신청</h3>
+      <p class="modal-desc">아래의 간단한 정보를 남겨주시면, 담당 크루가 24시간 이내에 직접 연락해 세부 연계 사항을 안내해 드립니다.</p>
+      
+      <form id="booking-form">
+        <div class="form-group">
+          <label class="form-label" for="user-name">성함 (실명)</label>
+          <input class="form-input" type="text" id="user-name" required placeholder="홍길동">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label" for="user-phone">연락처</label>
+          <input class="form-input" type="tel" id="user-phone" required placeholder="010-1234-5678">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label" for="user-email">이메일 주소</label>
+          <input class="form-input" type="email" id="user-email" required placeholder="name@example.com">
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label" for="user-message">참여 동기 및 크루에게 하고 싶은 말</label>
+          <textarea class="form-input form-textarea" id="user-message" placeholder="하코네 에키덴에 깊이 입문하고 싶거나, 숙박 예약 지원이 필요하신 사항 등을 편하게 알려주세요!"></textarea>
+        </div>
+        
+        <button class="btn btn-primary" type="submit" style="width: 100%; font-size: 1.1rem; padding: 1rem 0;">원정 합류 및 제출하기</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript Sheet -->
+  <script src="./app.js"></script>
+</body>
+</html>
